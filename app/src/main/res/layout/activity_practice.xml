@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".practiceActivity">
+
+    <TableRow>
+       <TextView android:text="Welcome Back!"
+           android:gravity="center"
+           android:layout_weight="1"
+           android:textSize="20dp"
+           android:padding="@dimen/inner_padding"
+    </TableRow>
+
+    <TableRow>
+        <TextView android:text="You've been missed"
+            android:gravity="center"
+            android:layout_weight="1"
+            android:textSize="18dp"
+            android:padding="@dimen/inner_padding"
+    </TableRow>
+    <TableRow>
+        <TextView android:text="Email"
+            android:gravity="left"
+            android:layout_weight="1"
+            android:textSize="16dp"
+            android:padding="@dimen/inner_padding"
+    </TableRow>
+    <TableRow>
+        <TextView android:text=" Enter your Email"
+            android:gravity="left"
+            android:layout_weight="1"
+            android:textSize="16dp"
+
+    </TableRow>
+    <TableRow>
+        <TextView android:text="Password"
+            android:gravity="left"
+            android:layout_weight="1"
+            android:textSize="16dp"
+            android:padding="@dimen/inner_padding"
+    </TableRow>
+    <TableRow>
+        <TextView android:text="Enter your Password"
+            android:gravity="left"
+            android:layout_weight="1"
+            android:textSize="16dp"
+
+    </TableRow>
+    <TableRow>
+        <TextView android:text="Forget Password?"
+            android:gravity="right"
+            android:layout_weight="1"
+            android:textSize="16dp"
+<!--            android:padding="@dimen/inner_padding"-->
+    </TableRow>
+    <TableRow>
+
+        <TextView
+            android:layout_weight="1"
+            android:background="#0058FD"
+            android:gravity="center"
+            android:text="Login"
+            android:textSize="18dp" />
+
+<!--            android:padding="@dimen/inner_padding"-->
+    </TableRow>
+    <TableRow>
+        <TextView android:text="Create new account"
+            android:gravity="center"
+            android:layout_weight="1"
+            android:textSize="18dp"
+            android:padding="@dimen/inner_padding"
+            tex
+    </TableRow>
+</TableLayout>
